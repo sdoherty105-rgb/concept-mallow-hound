@@ -17,11 +17,11 @@
     "qa": "npm run typecheck && npm run build && npm test && npm run test:e2e"
   },
   "dependencies": {
-    "@opennextjs/cloudflare": "^1.20.13",
+    "@opennextjs/cloudflare": "^1.21.2",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "wrangler": "^4.152.0"
+    "wrangler": "^4.177.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
